@@ -1,0 +1,14 @@
+input[name=sash]{
+    width: 605px;
+    height: 50px;
+    border-radius: 5px;
+}
+input::placeholder{
+    color:black;
+}
+body{
+padding-top: 200px;
+padding-left: 500px;
+background-image:url('ChatGPT Image Oct 21, 2025, 11_29_51 AM.png');
+background: size 800px; ;
+}

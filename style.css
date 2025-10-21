@@ -1,0 +1,20 @@
+table{
+    width:200px;
+    height:200px;
+    table-layout: fixed;
+    border-collapse:collapse;
+}
+input[name=inpu]{
+    width: 192px;
+    height: 80px;
+    background-color:lightblue;
+    border-width: 3px;
+   border-color: #22dfe6;
+   border-radius: 5px;
+}
+form{
+    text-align: center;
+}
+body{
+    padding-top: 100px;
+}
